@@ -1,0 +1,103 @@
+/* Reset básico e fonte moderna */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #121212;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    text-align: center;
+    background-color: #1e1e1e;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-size: 2.5rem;
+    background: linear-gradient(90deg, #00d2ff 0%, #3a7bd5 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.aviso {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* Cores específicas para os jogadores */
+.jogador-x { color: #00d2ff; }
+.jogador-o { color: #ff0055; }
+
+/* Configuração do Tabuleiro com CSS Grid */
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+    gap: 8px;
+    margin-bottom: 30px;
+    background-color: #333;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+/* Estilo de cada célula do jogo */
+.celula {
+    background-color: #1e1e1e;
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.celula:hover {
+    background-color: #2a2a2a;
+}
+
+.celula:active {
+    transform: scale(0.95);
+}
+
+/* Botão moderno */
+.btn-reiniciar {
+    background-color: #3a7bd5;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-weight: bold;
+}
+
+.btn-reiniciar:hover {
+    background-color: #00d2ff;
+    color: #121212;
+}
+
+.placar {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    background-color: #333;
+    padding: 10px 20px;
+    border-radius: 8px;
+    display: inline-block;
+}

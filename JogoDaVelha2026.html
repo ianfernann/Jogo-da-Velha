@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Velha Moderno</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="jogoDaVelha2026.js" defer></script>
+</head>
+<body onload="iniciar()">
+
+    <div class="container">
+        <h1>Jogo da Velha</h1>
+
+        <h1>Jogo da Velha</h1>
+        
+        <div class="placar">
+            <span class="jogador-x">X: <span id="pontos-x">0</span></span> | 
+            <span class="jogador-o">O: <span id="pontos-o">0</span></span>
+        </div>
+
+        <div id="aviso" class="aviso">
+        
+        <div id="aviso" class="aviso">
+            Vez do jogador: <span id="jogador-atual" class="jogador-x">X</span>
+        </div>
+
+        <div id="board" class="board"></div>
+
+        <button onclick="iniciar()" class="btn-reiniciar">Reiniciar Jogo</button>
+    </div>
+
+</body>
+</html>
